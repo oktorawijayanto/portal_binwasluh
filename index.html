@@ -395,9 +395,8 @@ body {
   display: none;
   position: fixed;
   inset: 0;
-  z-index: 990;
-  background: rgba(15, 23, 42, 0.36);
-  backdrop-filter: blur(2px);
+  z-index: 9990;
+  background: rgba(15, 23, 42, 0.42);
 }
 .sb-backdrop.open {
   display: block;
@@ -425,11 +424,13 @@ body {
     bottom: 0;
     width: min(290px, 84vw);
     max-height: 100vh;
-    z-index: 1000;
+    z-index: 10000;
     border-radius: 0 24px 24px 0;
     border-top: 0;
-    border-right: 1px solid rgba(255, 255, 255, 0.9);
-    background: rgba(255, 255, 255, 0.96);
+    border-right: 1px solid rgba(12, 74, 110, 0.12);
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
     transform: translateX(-105%);
     transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
     padding: max(18px, env(safe-area-inset-top)) 14px max(20px, env(safe-area-inset-bottom));
@@ -458,7 +459,7 @@ body {
   .orb-cyan-tl, .orb-gold-tr, .orb-blue-bl, .orb-sand-br {
     filter: none !important;
   }
-  .sidebar, .topbar {
+  .topbar {
     backdrop-filter: blur(10px) !important;
     -webkit-backdrop-filter: blur(10px) !important;
   }
@@ -473,9 +474,8 @@ body {
   <div class="orb orb-sand-br"></div>
 </div>
 
-<div class="sb-backdrop" id="sb-backdrop" aria-hidden="true"></div>
-
 <div class="workspace">
+  <div class="sb-backdrop" id="sb-backdrop" aria-hidden="true"></div>
   <aside class="sidebar" id="sidebar" aria-label="Navigasi Aplikasi">
     <div class="sb-brand">
       <div class="logo-badge" title="Portal BINWASLUH - SATPOL PP DIY">
